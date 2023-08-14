@@ -1,8 +1,11 @@
-cd: Entra no diretório especificado. - ENTRAR
-cd:: Retorna para a pasta raíz do usuário - SAIR
-cd ~: Retorna ao diretório anterior - RETORNAR
-mkdir: Cria um novo diretório com o nome especificado - CRIAR PASTAS
-rm -r: Apaga um diretório específico - DELETAR PASTAS
-ls: Exibe os arquivos e diretórios da pasta atual - EXIBIR ARQUIVOS
-cp: Copia um arquivo ou diretório e o cola em outro diretório - COPIAR ARQUIVOS
-mv: Move um arquivo específico de um diretório para outro diretório - MOVE ARQUIVOS
+*Para entrar em uma pasta: cd nome_da_pasta -exemplo- cd pasta_teste.
+
+*Para sair de uma pasta voltando para a pasta home: cd -exemplo- cd
+
+*Para visualizar o conteúdo da pasta: ls -exemplo- is
+
+*Para copia arquivos: cp. exemplo- cp.
+
+*Para criar uma pasta: mkdir nome da da pasta -exemplo-mkdir pasta_teste
+
+*Para mover uma pasta : mv (nome do arquivo e do diretório para onde deseja mover a pasta) -exemplo- mv arquivo_teste /pasta_teste
