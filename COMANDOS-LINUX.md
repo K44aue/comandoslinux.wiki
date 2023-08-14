@@ -1,39 +1,8 @@
-Welcome to the comandoslinux wiki!
- 
-Navegar entre pastas (entrar, sair, voltar)
-ENTRAR
-
-cd
-Este comando entra em uma pasta.
-´cd nome_da_pasta´
-SAIR
-
-~
-Este comando sai da pasta.
-cd ~
-VOLTAR
-
-..
-Este comando volta pro arquivo anterior.
-cd ..
-Criar pastas
-mkdir
-Este comando cria uma nova pasta.
-mkdir nome_da_pasta
-Deletar pastas
-rmdir
-Este comando deleta uma pasta.
-rmdir nome_da_pasta
-Exibir arquivos
-cat
-Este comando exibi arquivos.
-cat nome_do_arquivo
-Copiar arquivos
-cp
-Este comando copia um arquivo.
-cp origem destino
-Mover arquivos
-*mv
-
-Este comando move um arquivo.
-mv origem destino
+cd: Entra no diretório especificado. - ENTRAR
+cd:: Retorna para a pasta raíz do usuário - SAIR
+cd ~: Retorna ao diretório anterior - RETORNAR
+mkdir: Cria um novo diretório com o nome especificado - CRIAR PASTAS
+rm -r: Apaga um diretório específico - DELETAR PASTAS
+ls: Exibe os arquivos e diretórios da pasta atual - EXIBIR ARQUIVOS
+cp: Copia um arquivo ou diretório e o cola em outro diretório - COPIAR ARQUIVOS
+mv: Move um arquivo específico de um diretório para outro diretório - MOVE ARQUIVOS
